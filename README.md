@@ -1,4 +1,4 @@
-# PolicyGuard — Multimodal Legal Redline & RAG Inspector
+# ClauseLens — Multimodal Legal Redline & RAG Inspector
 
 PolicyGuard is a zero-framework Retrieval-Augmented Generation (RAG) web application that audits Terms of Service and Privacy Policies on a deterministic 100-point consumer risk rubric, highlights risky clauses in a redline viewer, and answers questions in any language via text or voice.
 
